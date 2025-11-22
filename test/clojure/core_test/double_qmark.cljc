@@ -21,13 +21,7 @@
          true  0.0
          true  1.0
          true  -1.0
-         #?@(:jank
-             [;; Since currently jank doesn't support `float` (`jank::f32`) literal values only `double` (`jank::f64`)
-              ;; literal values, there is no difference in the implementation of `float` and `double`.
-              true (float 0.0)
-              true (float 1.0)
-              true (float -1.0)]
-             :cljs
+         #?@(:cljs
              [true (float 0.0)
               true (float 1.0)
               true (float -1.0)]
